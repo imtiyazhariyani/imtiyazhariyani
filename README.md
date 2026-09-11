@@ -2,7 +2,7 @@
 
 # Hi, I'm Imtiyaz 👋
 
-### PhD Candidate | Bioinformatics Intern at Zoetis
+### PhD Candidate | Prev @ Zoetis, Amgen
 
 I build tools and analyses that turn large-scale sequencing data into biological insight, especially across **single-cell and bulk RNA-seq**, **ATAC-seq**, **proteomics** and **whole-genome sequencing**.
 
