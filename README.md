@@ -4,7 +4,7 @@
 
 ### PhD Candidate | Bioinformatics Intern at Zoetis
 
-I build tools and analyses that turn large-scale sequencing data into biological insight, especially across **single-cell and bulk RNA-seq**, **ATAC-seq**, and **whole-genome sequencing**.
+I build tools and analyses that turn large-scale sequencing data into biological insight, especially across **single-cell and bulk RNA-seq**, **ATAC-seq**, **proteomics** and **whole-genome sequencing**.
 
 </div>
 
@@ -16,7 +16,7 @@ I am a PhD candidate at **UC Irvine** working at the intersection of **evolution
 
 Alongside my PhD, I have gained industry bioinformatics experience through internships at Amgen and Zoetis, where I have worked on large-scale sequencing analysis, reproducible workflows, and genomics tool development.
 
-I enjoy building reproducible pipelines, analyzing high-dimensional biological data, and translating complex genomic patterns into clear biological stories. I am also interested in using AI tools and agentic workflows to make bioinformatics more efficient, reproducible, and accessible.
+I enjoy building reproducible pipelines, analyzing high-dimensional biological data, and translating complex omics patterns into clear biological stories. I am also interested in using AI tools and agentic workflows to make bioinformatics more efficient, reproducible, and accessible.
 
 ---
 
