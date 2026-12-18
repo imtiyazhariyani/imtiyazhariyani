@@ -1,10 +1,22 @@
 [![Imtiyaz Hariyani, PhD · Computational biologist · Explore my interactive single-cell atlas](atlas.png)](https://imtiyazhariyani.github.io/)
 
-I build software for genomics and use machine learning to study gene regulation. For my PhD in Biological Sciences at UC Irvine, I analyzed 106,328 nuclei to map gene expression across 27 cell types.
+I’m a computational biologist interested in how gene regulation shapes development and disease. I analyze single-cell and spatial data to uncover patterns that tissue averages can hide. I use those observations to develop hypotheses about the underlying biology and test them with other data, such as chromatin profiles.
 
-The drug discovery team at Amgen adopted a DNA variant-calling pipeline I built on AWS. At Zoetis, I used single-cell and spatial transcriptomics to study atopic dermatitis and chronic kidney disease.
+[**Portfolio**](https://imtiyazhariyani.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=xJCm3cEAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/imtiyazhariyani/) · [Email](mailto:imtiyaz1hariyani@gmail.com)
 
-[**Portfolio**](https://imtiyazhariyani.github.io/) · [PLOS Biology paper](https://doi.org/10.1371/journal.pbio.3003869) · [Google Scholar](https://scholar.google.com/citations?user=xJCm3cEAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/imtiyazhariyani/) · [Email](mailto:imtiyaz1hariyani@gmail.com)
+## Experience
+
+- **UC Irvine** · PhD in Biological Sciences · 2021–2026  
+  In [our *PLOS Biology* study](https://doi.org/10.1371/journal.pbio.3003869), I analyzed 106,328 nuclei from two fruit fly species. Among genes with consistent expression differences between species, about 40% differed in just one cell type.
+
+- **Zoetis** · Bioinformatics Intern · Summer 2026  
+  I analyzed single-cell data from canine immune cells to help prioritize drug targets for atopic dermatitis. I also used spatial transcriptomics to map inflammation and fibrosis in cats with chronic kidney disease.
+
+- **Amgen** · NGS Bioinformatics Intern · Summer 2024  
+  I investigated missed DNA variants and improved detection while keeping false positives low. The AWS workflow I built achieved over 90% sensitivity and precision, and the drug discovery team adopted it.
+
+- **NYU Abu Dhabi** · Bioinformatician · 2019–2021  
+  I analyzed whole-genome and bulk RNA sequencing data for the Evolutionary Genomics Lab. I assembled and annotated genomes, identified genetic variants, and compared gene expression across samples.
 
 ## Selected projects
 
