@@ -1,97 +1,17 @@
-<div align="center">
+[![Imtiyaz Hariyani, PhD · Computational biologist · Explore my interactive single-cell atlas](atlas.png)](https://imtiyazhariyani.github.io/)
 
-# Hi, I'm Imtiyaz 👋
+I build software for genomics and use machine learning to study gene regulation. For my PhD in Biological Sciences at **UC Irvine**, I analyzed 106,328 nuclei to map gene expression across 27 cell types.
 
-### PhD Candidate | Prev @ Zoetis, Amgen
+The drug discovery team at **Amgen** adopted a DNA variant-calling pipeline I built on AWS. At **Zoetis**, I used single-cell and spatial transcriptomics to study atopic dermatitis and chronic kidney disease.
 
-I build tools and analyses that turn large-scale sequencing data into biological insight, especially across **single-cell and bulk RNA-seq**, **ATAC-seq**, **proteomics** and **whole-genome sequencing**.
+[**Portfolio**](https://imtiyazhariyani.github.io/) · [PLOS Biology paper](https://doi.org/10.1371/journal.pbio.3003869) · [Google Scholar](https://scholar.google.com/citations?user=xJCm3cEAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/imtiyazhariyani/) · [Email](mailto:imtiyaz1hariyani@gmail.com)
 
-</div>
+## Selected projects
 
----
+[**Single-cell atlas**](https://github.com/Ranz-Lab/drosophila-snRNAseq) · Compare expression of 11,481 genes across cell types in the fruit fly testis and ovary.
 
-## 🧬 About me
+[**Transposable elements**](https://github.com/Ranz-Lab/drosophila-w1118-TE) · I tracked activity at 9,466 sites to find out which copies of nearly identical DNA sequences produced RNA.
 
-I am a PhD candidate at **UC Irvine** working at the intersection of **evolutionary genomics, computational biology, and AI-assisted bioinformatics**. My research focuses on how gene and transposable element expression evolve across cell types, especially in the _Drosophila_ germline.
+[**scGenePredix**](https://github.com/imtiyazhariyani/scGenePredix) · A PyTorch convolutional neural network that predicts gene expression from chromatin accessibility in human brain cells.
 
-Alongside my PhD, I have gained industry bioinformatics experience through internships at Amgen and Zoetis, where I have worked on large-scale sequencing analysis, reproducible workflows, and genomics tool development.
-
-I enjoy building reproducible pipelines, analyzing high-dimensional biological data, and translating complex omics patterns into clear biological stories. I am also interested in using AI tools and agentic workflows to make bioinformatics more efficient, reproducible, and accessible.
-
----
-
-## 🔬 Current focus
-
-* Single-cell and single-nucleus RNA-seq analysis
-* Comparative genomics across cell types and species
-* Transposable element expression in the germline
-* Bioinformatics tooling for scalable biological discovery
-
----
-
-## 🛠️ Tools & skills
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge\&logo=r\&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge\&logo=gnubash\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![SLURM](https://img.shields.io/badge/SLURM-HPC-blue?style=for-the-badge)
-![Seurat](https://img.shields.io/badge/Seurat-single--cell-purple?style=for-the-badge)
-![Bioinformatics](https://img.shields.io/badge/Bioinformatics-genomics-green?style=for-the-badge)
-
-</div>
-
----
-
-## 🚀 Featured areas
-
-### 🧫 Single-cell genomics
-
-Cell type annotation, differential expression, pseudotime, compositional analysis, and cross-species integration.
-
-### 🧬 Transposable elements
-
-Family-level and locus-resolved TE expression analysis using single-cell and bulk genomic data.
-
-### 🧪 Chromatin and epigenomics
-
-CUT&Tag / ChIP-style signal analysis, chromatin compartment comparisons, and regulatory genomics.
-
-### 📊 Reproducible research
-
-Pipelines, visualization workflows, statistical modeling, and clean scientific reporting.
-
----
-
-## 📌 Selected projects
-
-| Project                              | Description                                                                                           |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------------- |
-| **Single-cell gonad atlas**          | Comparative single-nucleus RNA-seq analysis of testis and ovary across Drosophila species and strains |
-| **TE expression in spermatogenesis** | Locus-resolved analysis of transposable element activation across male germline development           |                                 |
-| **Bioinformatics workflows**         | Reproducible pipelines for sequencing data processing, visualization, and statistical analysis        |
-
----
-
-## 🌱 What I care about
-
-I am especially interested in using computational biology to understand how genomes are regulated, how cell types evolve, and how large-scale biological data can be made more interpretable and useful.
-
-I am also excited by the growing overlap between **AI, genomics, and biomedical research**, especially tools that help scientists move from raw data to insight faster.
-
----
-
-## 🤝 Let’s connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Imtiyaz%20Hariyani-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/imtiyazhariyani/)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-red?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:imtiyaz1hariyani@gmail.com)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Research-4285F4?style=for-the-badge\&logo=googlescholar\&logoColor=white)](https://scholar.google.com/citations?user=xJCm3cEAAAAJ&hl=en)
-
-</div>
-
----
+[**SingleCellAgent**](https://github.com/imtiyazhariyani/SingleCellAgent) · A prototype that uses Claude to turn biological questions into reproducible Scanpy analyses and check the results.
